@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "PixelPrompt",
+  "version": "1.0.1",
+  "description": "PixelPrompt — A Chrome extension for selecting UI elements and copying their code.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_icon": {
+      "16": "images/icon16.png",
+      "48": "images/icon48.png",
+      "128": "images/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "images/icon16.png",
+    "48": "images/icon48.png",
+    "128": "images/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["content/content.js", "content/page-bridge.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
